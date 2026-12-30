@@ -2,7 +2,14 @@ export default function Tui() {
     return (
     <div className="tui flex flex-col">
         {/* TOP GRAY BAR */}
-        <div className="h-8 relative top-0 bg-(--tui-gray) flex flex-row"></div>
+        <div className="h-8 relative top-0 bg-(--tui-gray) flex flex-row items-center">
+            <div className="hover:bg-(--tui-black) hover:cursor-pointer px-2 hover:text-white">Section 1</div>
+            <div>|</div>
+            <div className="hover:bg-(--tui-black) hover:cursor-pointer px-2 hover:text-white">Section 2</div>
+            <div>|</div>
+            <div className="hover:bg-(--tui-black) hover:cursor-pointer px-2 hover:text-white">Section 3</div>
+            <div>|</div>
+        </div>
         {/* WINDOW */}
         <div className="outer-border bg-[#AAAAAA] m-auto max-w-162.5 min-w-162.5">
             <div className="text-white h-6.5 leading-6.5 bg-(--tui-darkblue) text-center tracking-[1px]">TITLE</div>
