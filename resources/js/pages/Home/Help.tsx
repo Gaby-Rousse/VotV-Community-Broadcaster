@@ -33,7 +33,7 @@ export default function Help() {
 
 function HelpSubjects() {
     return (
-        <fieldset className="help-subjects links">
+        <fieldset className="help-subjects actions">
             <legend>Subjects</legend>
             <a className="p-2" href="#how-to">How to</a>
             <a className="p-2" href="#online-txt-generator">Online.txt generator</a>

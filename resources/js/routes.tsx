@@ -10,6 +10,7 @@ import UpdatePassword from "./pages/Account/UpdatePassword.tsx";
 import Tui from './pages/Dev/Tui'
 import Help from './pages/Home/Help'
 import Support from './pages/Support/Support'
+import DesignSystems from "./pages/Dev/DesignSystems.tsx";
 
 
 
@@ -26,5 +27,6 @@ export const router = createBrowserRouter([
     { path: '/update-profile', element: <UpdateProfile /> },
     { path: '/update-password', element: <UpdatePassword /> },
     { path: '/tui', element: <Tui/>},
+    { path: '/design', element: <DesignSystems/>},
     { path: '/help', element: <Help/>},
 ]);
