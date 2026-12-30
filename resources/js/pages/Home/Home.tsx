@@ -46,15 +46,15 @@ export function Nav() {
                     </button>
                 </div>
 
-                <div className="hidden sm:flex flex-row gap-4 mr-4 ml-auto">
-                    <Link className="mt-auto mb-auto p-2 w-28" to="/">Home</Link>
-                    <Link className="mt-auto mb-auto p-2 w-28" to="/radio">Radio</Link>
-                    <Link className="mt-auto mb-auto p-2 w-28" to="/tv">TV</Link>
-                    <Link className="mt-auto mb-auto p-2 w-28" to="/upload">Upload</Link>
+                <div className="hidden hello sm:flex flex-row gap-4 mr-4 ml-auto">
+                    <Link to="/">Home</Link>
+                    <Link to="/radio">Radio</Link>
+                    <Link to="/tv">TV</Link>
+                    <Link to="/upload">Upload</Link>
                     {isAuthenticated(user) ? (
-                        <Link className="mt-auto mb-auto p-2 w-28" to="/account">Account</Link>
+                        <Link to="/account">Account</Link>
                     ) : (
-                        <Link className="mt-auto mb-auto p-2 w-28" to="/login">Login</Link>
+                        <Link to="/login">Login</Link>
                     )}
                     {isAuthenticated(user) && <Notifications/>}
                 </div>
@@ -66,14 +66,14 @@ export function Nav() {
                         isOpen ? "translate-x-0" : "translate-x-full"
                     }`}
                 >
-                    <Link className="mx-auto p-2 w-36" to="/">Home</Link>
-                    <Link className="mx-auto p-2 w-36" to="/radio">Radio</Link>
-                    <Link className="mx-auto p-2 w-36" to="/tv">TV</Link>
-                    <Link className="mx-auto p-2 w-36" to="/upload">Upload</Link>
+                    <Link to="/">Home</Link>
+                    <Link to="/radio">Radio</Link>
+                    <Link to="/tv">TV</Link>
+                    <Link to="/upload">Upload</Link>
                     {isAuthenticated(user) ? (
-                        <Link className="mx-auto p-2 w-36" to="/account">Account</Link>
+                        <Link to="/account">Account</Link>
                     ) : (
-                        <Link className="mx-auto p-2 w-36" to="/login">Login</Link>
+                        <Link to="/login">Login</Link>
                     )}
                     {isAuthenticated(user) && <Notifications className="mx-auto"/>}
                 </div>
@@ -120,39 +120,36 @@ export function Content() {
                     </div>
                 </div>
 
-                <div className="panel links">
+                <div className="panel actions">
                     <div className="subtitle text-center">
                         Links
                     </div>
                     <div className="flex relative flex-col gap-4 mt-2 mb-6 items-center sm:items-baseline">
-                        <Link className="p-2 w-full" to="/changelog">Changelog</Link>
-                        <Link className="p-2" to="/credits">Credits</Link>
-                        <Link className="p-2" to="/history">History</Link>
-                        <Link className="p-2" to="/help">Help</Link>
+                        <Link to="/changelog">Changelog</Link>
+                        <Link to="/credits">Credits</Link>
+                        <Link to="/history">History</Link>
+                        <Link to="/help">Help</Link>
 
                         <div className="flex flex-row w-full justify-between gap-10">
-                            <a className="p-2 w-40 home-button" href="https://votvbroadcast.com/txt/radio.txt">
+                            <a className="w-40" href="https://votvbroadcast.com/txt/radio.txt">
                                 Radios Streams
                             </a>
-                            <a className="p-2 w-40 home-button" href="https://votvbroadcast.com/txt/tv.txt">
+                            <a className="w-40" href="https://votvbroadcast.com/txt/tv.txt">
                                 TV Streams
                             </a>
                         </div>
                         <div className="flex flex-row w-full justify-between gap-10">
-                        <Link className="p-2 w-40 home-button" to="/suggestions">Suggestions</Link>
-                        <Link className="p-2 w-40 home-button" to="/bugs">Bugs</Link>
+                        <Link className="w-40" to="/suggestions">Suggestions</Link>
+                        <Link className="w-40" to="/bugs">Bugs</Link>
                         </div>
 
                         <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl subtitle">External</div>
                         <div className="flex flex-row w-full justify-between gap-10">
-                            <a className="p-2 w-40 home-button" href="https://votv.dev">votv.dev</a>
-                            <a className="p-2 w-40 home-button" href="https://assets.votvbroadcast.com/">Assets Hub</a>
+                            <a className="w-40" href="https://votv.dev">votv.dev</a>
+                            <a className="w-40" href="https://assets.votvbroadcast.com/">Assets Hub</a>
                         </div>
 
-                        <a
-                            className="p-2 w-90 home-button"
-                            href="https://github.com/Foxaryse/ArchiveCommunityBranch/tree/main/linux/scripts/onlinevideoworkaround"
-                        >
+                        <a href="https://github.com/Foxaryse/ArchiveCommunityBranch/tree/main/linux/scripts/onlinevideoworkaround">
                             onlinevideoworkaround
                             <br/> (TV streams on Linux!)
                         </a>

@@ -20,12 +20,13 @@
             }
         }
 
-        .links {
+        .actions {
             display: flex;
             flex-direction: column;
             margin: 0 auto;
             a {
                 width: 100%;
+                padding: 0.5rem;
             }
         }
 
@@ -48,7 +49,7 @@
             margin-top: 3.75rem;
         }
 
-        .links {
+        .actions {
             margin: 0;
         }
     }

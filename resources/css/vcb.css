@@ -3,11 +3,11 @@
     --votv-darkgreen: #006842;
     --votv-border: 2px solid var(--votv-green);
     --votv-hover: var(--votv-darkgreen);
-    --votv-url: rgba(111, 247, 219);
+    --votv-url: #6FF7DB;
     --votv-panel-bg: rgba(0, 0, 0, 0.8);
     --votv-nav-bg: rgba(0, 0, 0, 0.8);
     --votv-title-shadow: #8A8A8A 1.3px 1.3px 8px, #8A8A8A -1.3px -1.3px 8px;
-    --votv-subtitle-shadow: #04AA6D 1.3px 1.3px 8px, #04AA6D -1.3px -1.3px 8px;
+    --votv-subtitle-shadow: var(--votv-green) 1.3px 1.3px 8px, var(--votv-green) -1.3px -1.3px 8px;
     --votv-border-radius: 20px;
     --votv-font: "Share Tech Mono";
 }
@@ -49,7 +49,7 @@
         font-size: var(--text-4xl);
     }
 
-    .links a, nav a, button {
+    .actions a, nav a, button {
         color: white;
         text-align: center;
         text-decoration: none;
@@ -63,13 +63,23 @@
         }
     }
 
+    nav a {
+        margin: auto 0;
+        width: 7rem;
+        padding: 0.5rem;
+    }
+
+    @media (width <= theme(--breakpoint-sm)) {
+        nav a {
+            width: 9rem;
+            margin: 0 auto;
+        }
+    }
+
     .scrollbar {
         flex: 1;
         min-height: 0;
         height: 100%;
-    }
-
-    .simplebar-content {
     }
 
     .simplebar-track.simplebar-vertical {
